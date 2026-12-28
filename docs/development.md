@@ -5,7 +5,7 @@ preparation.
 
 ## Prerequisites
 
-- Node.js 22+ and npm 10+.
+- Node.js 26.13+ (semantic-release needs it) and npm 11+.
 - Firefox Developer Edition (easier temporary add-on installs).
 - `web-ext` (installed locally via npm dev dependency).
 - Optional: `git-lfs` once screenshots/fixtures are tracked.
@@ -44,7 +44,7 @@ Adjust or extend the scripts inside `package.json` as the codebase grows.
 ## Continuous Integration
 
 - Every pull request (and pushes to `main`) triggers the `ci.yml` workflow, which runs `npm run lint`, `npm run test`,
-  and `npm run build` on Ubuntu with Node.js 22. Keep the build green before merging.
+  and `npm run build` on Ubuntu with Node.js 26. Keep the build green before merging.
 - Add or adjust tests as you touch parser logic; they are part of `npm test` and therefore block the workflow if they
   fail.
 
