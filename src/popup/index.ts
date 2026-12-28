@@ -80,6 +80,8 @@ class DatePicker {
     this.container.classList.toggle('hidden', !show);
     if (show) {
       this.render();
+      // The calendar expands inline, so it often opens below the visible part of the popup
+      this.container.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
   }
 

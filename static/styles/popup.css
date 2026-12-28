@@ -144,6 +144,7 @@ label.checkbox input[type='checkbox'] {
   background: #fff;
   box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
   z-index: 5;
+  scroll-margin: 0.75rem;
 }
 
 .date-picker-header {
