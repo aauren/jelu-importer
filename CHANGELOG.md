@@ -1,3 +1,14 @@
+# [1.11.0](https://github.com/aauren/jelu-importer/compare/v1.10.1...v1.11.0) (2026-12-28)
+
+### Bug Fixes
+
+* **popup:** scroll calendar into view when opened ([0863e2b](https://github.com/aauren/jelu-importer/commit/0863e2bda568900fec1c5309fac0bca84bcac974))
+
+### Features
+
+* **ci:** update node v24 -> v26 and drop release action ([e739c16](https://github.com/aauren/jelu-importer/commit/e739c1668117cf3ada1e9fb57e99827b6469c178))
+* **package.json:** update dependencies ([fa9ad3f](https://github.com/aauren/jelu-importer/commit/fa9ad3fe13a8eedd233437b27d1f7eae13e0ce8c))
+
 ## [1.10.1](https://github.com/aauren/jelu-importer/compare/v1.10.0...v1.10.1) (2026-10-04)
 
 
